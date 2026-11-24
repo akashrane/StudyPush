@@ -30,6 +30,7 @@ Go to **Actions** tab → select the workflow → click **Run workflow**
 
 | Date | Topic | Category |
 |------|-------|----------|
+| 2026-11-24 | [PCA](articles/unsupervised-learning/2026-11-24_pca.md) | Unsupervised Learning |
 | 2026-11-23 | [Time Series Forecasting](articles/time-series/2026-11-23_time-series-forecasting.md) | Time Series |
 | 2026-11-22 | [PCA](articles/unsupervised-learning/2026-11-22_pca.md) | Unsupervised Learning |
 | 2026-11-21 | [Feature Engineering](articles/data-preprocessing/2026-11-21_feature-engineering.md) | Data Preprocessing |

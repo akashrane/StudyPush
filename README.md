@@ -30,6 +30,7 @@ Go to **Actions** tab → select the workflow → click **Run workflow**
 
 | Date | Topic | Category |
 |------|-------|----------|
+| 2026-12-03 | [K-Means Clustering](articles/unsupervised-learning/2026-12-03_k-means-clustering.md) | Unsupervised Learning |
 | 2026-12-02 | [Random Forest](articles/machine-learning/2026-12-02_random-forest.md) | Machine Learning |
 | 2026-11-30 | [Cross-Validation](articles/model-evaluation/2026-11-30_cross-validation.md) | Model Evaluation |
 | 2026-11-29 | [A/B Testing](articles/statistics/2026-11-29_ab-testing.md) | Statistics |

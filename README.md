@@ -30,6 +30,7 @@ Go to **Actions** tab → select the workflow → click **Run workflow**
 
 | Date | Topic | Category |
 |------|-------|----------|
+| 2026-12-05 | [Feature Engineering](articles/data-preprocessing/2026-12-05_feature-engineering.md) | Data Preprocessing |
 | 2026-12-04 | [XGBoost](articles/machine-learning/2026-12-04_xgboost.md) | Machine Learning |
 | 2026-12-03 | [K-Means Clustering](articles/unsupervised-learning/2026-12-03_k-means-clustering.md) | Unsupervised Learning |
 | 2026-12-02 | [Random Forest](articles/machine-learning/2026-12-02_random-forest.md) | Machine Learning |

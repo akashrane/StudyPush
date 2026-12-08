@@ -30,6 +30,7 @@ Go to **Actions** tab → select the workflow → click **Run workflow**
 
 | Date | Topic | Category |
 |------|-------|----------|
+| 2026-12-08 | [Handling Missing Data](articles/data-preprocessing/2026-12-08_handling-missing-data.md) | Data Preprocessing |
 | 2026-12-07 | [Handling Missing Data](articles/data-preprocessing/2026-12-07_handling-missing-data.md) | Data Preprocessing |
 | 2026-12-06 | [Bias-Variance Tradeoff](articles/ml-theory/2026-12-06_bias-variance-tradeoff.md) | ML Theory |
 | 2026-12-05 | [Feature Engineering](articles/data-preprocessing/2026-12-05_feature-engineering.md) | Data Preprocessing |

@@ -30,6 +30,7 @@ Go to **Actions** tab → select the workflow → click **Run workflow**
 
 | Date | Topic | Category |
 |------|-------|----------|
+| 2026-12-14 | [NLP Basics](articles/nlp/2026-12-14_nlp-basics.md) | NLP |
 | 2026-12-13 | [Linear Regression](articles/machine-learning/2026-12-13_linear-regression.md) | Machine Learning |
 | 2026-12-12 | [Feature Engineering](articles/data-preprocessing/2026-12-12_feature-engineering.md) | Data Preprocessing |
 | 2026-12-11 | [PCA](articles/unsupervised-learning/2026-12-11_pca.md) | Unsupervised Learning |

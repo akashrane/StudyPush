@@ -30,6 +30,7 @@ Go to **Actions** tab → select the workflow → click **Run workflow**
 
 | Date | Topic | Category |
 |------|-------|----------|
+| 2026-12-16 | [Bias-Variance Tradeoff](articles/ml-theory/2026-12-16_bias-variance-tradeoff.md) | ML Theory |
 | 2026-12-15 | [Exploratory Data Analysis](articles/data-analysis/2026-12-15_exploratory-data-analysis.md) | Data Analysis |
 | 2026-12-14 | [NLP Basics](articles/nlp/2026-12-14_nlp-basics.md) | NLP |
 | 2026-12-13 | [Linear Regression](articles/machine-learning/2026-12-13_linear-regression.md) | Machine Learning |

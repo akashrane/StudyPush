@@ -30,6 +30,7 @@ Go to **Actions** tab → select the workflow → click **Run workflow**
 
 | Date | Topic | Category |
 |------|-------|----------|
+| 2026-12-17 | [Cross-Validation](articles/model-evaluation/2026-12-17_cross-validation.md) | Model Evaluation |
 | 2026-12-16 | [Data Visualization](articles/data-visualization/2026-12-16_data-visualization.md) | Data Visualization |
 | 2026-12-16 | [Bias-Variance Tradeoff](articles/ml-theory/2026-12-16_bias-variance-tradeoff.md) | ML Theory |
 | 2026-12-15 | [Exploratory Data Analysis](articles/data-analysis/2026-12-15_exploratory-data-analysis.md) | Data Analysis |

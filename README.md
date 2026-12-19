@@ -30,6 +30,7 @@ Go to **Actions** tab → select the workflow → click **Run workflow**
 
 | Date | Topic | Category |
 |------|-------|----------|
+| 2026-12-19 | [A/B Testing](articles/statistics/2026-12-19_ab-testing.md) | Statistics |
 | 2026-12-18 | [A/B Testing](articles/statistics/2026-12-18_ab-testing.md) | Statistics |
 | 2026-12-17 | [Cross-Validation](articles/model-evaluation/2026-12-17_cross-validation.md) | Model Evaluation |
 | 2026-12-16 | [Data Visualization](articles/data-visualization/2026-12-16_data-visualization.md) | Data Visualization |

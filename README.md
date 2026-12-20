@@ -30,6 +30,7 @@ Go to **Actions** tab → select the workflow → click **Run workflow**
 
 | Date | Topic | Category |
 |------|-------|----------|
+| 2026-12-20 | [Pandas Essentials](articles/python-tools/2026-12-20_pandas-essentials.md) | Python Tools |
 | 2026-12-19 | [A/B Testing](articles/statistics/2026-12-19_ab-testing.md) | Statistics |
 | 2026-12-18 | [A/B Testing](articles/statistics/2026-12-18_ab-testing.md) | Statistics |
 | 2026-12-17 | [Cross-Validation](articles/model-evaluation/2026-12-17_cross-validation.md) | Model Evaluation |

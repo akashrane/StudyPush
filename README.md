@@ -30,6 +30,7 @@ Go to **Actions** tab → select the workflow → click **Run workflow**
 
 | Date | Topic | Category |
 |------|-------|----------|
+| 2026-12-24 | [Support Vector Machines](articles/machine-learning/2026-12-24_support-vector-machines.md) | Machine Learning |
 | 2026-12-23 | [Support Vector Machines](articles/machine-learning/2026-12-23_support-vector-machines.md) | Machine Learning |
 | 2026-12-22 | [Linear Regression](articles/machine-learning/2026-12-22_linear-regression.md) | Machine Learning |
 | 2026-12-21 | [Support Vector Machines](articles/machine-learning/2026-12-21_support-vector-machines.md) | Machine Learning |

@@ -30,6 +30,7 @@ Go to **Actions** tab → select the workflow → click **Run workflow**
 
 | Date | Topic | Category |
 |------|-------|----------|
+| 2026-12-28 | [XGBoost](articles/machine-learning/2026-12-28_xgboost.md) | Machine Learning |
 | 2026-12-27 | [Logistic Regression](articles/machine-learning/2026-12-27_logistic-regression.md) | Machine Learning |
 | 2026-12-26 | [A/B Testing](articles/statistics/2026-12-26_ab-testing.md) | Statistics |
 | 2026-12-25 | [Pandas Essentials](articles/python-tools/2026-12-25_pandas-essentials.md) | Python Tools |

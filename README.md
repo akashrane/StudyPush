@@ -30,6 +30,7 @@ Go to **Actions** tab → select the workflow → click **Run workflow**
 
 | Date | Topic | Category |
 |------|-------|----------|
+| 2026-12-31 | [Feature Engineering](articles/data-preprocessing/2026-12-31_feature-engineering.md) | Data Preprocessing |
 | 2026-12-30 | [Support Vector Machines](articles/machine-learning/2026-12-30_support-vector-machines.md) | Machine Learning |
 | 2026-12-29 | [Bias-Variance Tradeoff](articles/ml-theory/2026-12-29_bias-variance-tradeoff.md) | ML Theory |
 | 2026-12-28 | [XGBoost](articles/machine-learning/2026-12-28_xgboost.md) | Machine Learning |
